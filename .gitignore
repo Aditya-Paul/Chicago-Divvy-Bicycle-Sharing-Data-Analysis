@@ -1,0 +1,11 @@
+# Ignore database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore large datasets
+archive/data.csv
+archive/data_raw.csv
+
+# Ignore Jupyter temporary files
+.ipynb_checkpoints/
